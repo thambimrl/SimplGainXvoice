@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /wallet
+
+Sitemap: https://simplgainx-git.web.app/sitemap.xml

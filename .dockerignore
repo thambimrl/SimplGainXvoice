@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.*
+.firebase
+.git
+*.log
+*.mp4
+*.zip
+voiceover/
+tests/voice/results/
+tests/voice/utterances/

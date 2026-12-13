@@ -1,0 +1,14 @@
+[
+  {"id": "en_croma_tv", "lang": "English", "voice": "Kore", "text": "Which card should I use for a forty thousand rupee TV at Croma?", "expect": {"merchant": "Croma TV", "amount": 40000}},
+  {"id": "hi_amazon_laptop", "lang": "Hinglish", "voice": "Puck", "text": "Amazon pe pachpan hazaar ka laptop le raha hoon, kaunsa card use karun?", "expect": {"merchant": "Amazon laptop", "amount": 55000}},
+  {"id": "en_swiggy", "lang": "English", "voice": "Charon", "text": "Swiggy order of eight hundred and fifty rupees. Which card?", "expect": {"merchant": "Swiggy dinner", "amount": 850}},
+  {"id": "ta_flipkart_phone", "lang": "Tanglish", "voice": "Aoede", "text": "Flipkart la padhinainthu aayiram rupees ku phone vaanguren, endha card best?", "expect": {"merchant": "Flipkart phone", "amount": 15000}},
+  {"id": "en_petrol", "lang": "English", "voice": "Fenrir", "text": "Filling petrol for three thousand rupees at Indian Oil. Which card?", "expect": {"merchant": "Indian Oil petrol", "amount": 3000}},
+  {"id": "hi_zomato", "lang": "Hinglish", "voice": "Leda", "text": "Zomato pe baarah sau ka order hai, kaunsa card?", "expect": {"merchant": "Zomato order", "amount": 1200}},
+  {"id": "en_bescom", "lang": "English", "voice": "Orus", "text": "Paying my BESCOM electricity bill, two thousand four hundred rupees. Best card?", "expect": {"merchant": "BESCOM electricity bill", "amount": 2400}},
+  {"id": "hi_kirana_upi", "lang": "Hinglish", "voice": "Zephyr", "text": "Kirana dukaan pe UPI se paanch sau dena hai, kaunsa card?", "expect": {"merchant": "Kirana shop UPI", "amount": 500}},
+  {"id": "ta_bpcl_diesel", "lang": "Tanglish", "voice": "Kore", "text": "BPCL la rendaayiram rupees ku diesel, endha card?", "expect": {"merchant": "BPCL diesel", "amount": 2000}},
+  {"id": "en_myntra", "lang": "English", "voice": "Puck", "text": "Myntra shopping, six thousand five hundred rupees. Which card gives the most back?", "expect": {"merchant": "Myntra shopping", "amount": 6500}},
+  {"id": "hi_jio", "lang": "Hinglish", "voice": "Charon", "text": "Jio recharge saat sau ninyaanve ka, kaunsa card?", "expect": {"merchant": "Jio recharge", "amount": 799}},
+  {"id": "en_airtel", "lang": "English", "voice": "Aoede", "text": "Airtel broadband bill, one thousand one hundred and seventy-nine rupees. Which card?", "expect": {"merchant": "Airtel broadband bill", "amount": 1179}}
+]

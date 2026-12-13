@@ -1,0 +1,6 @@
+{
+  "name": "SimplGainX",
+  "description": "Same spends, more gains. Money-saving assistant for India's city earners: see what you lose paying by debit or UPI, find your best 1-3 cards, and verify every rupee against bank clauses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
